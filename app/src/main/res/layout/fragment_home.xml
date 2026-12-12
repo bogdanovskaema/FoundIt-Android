@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCE4EC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Welcome to Found It!"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:textColor="#D63384" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="25dp"
+            android:text="We bring lost things back home."
+            android:textSize="17sp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:textColor="#94536F" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeProfileButton"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_marginBottom="10dp"
+            android:text="My Profile"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FFF9FC"
+            app:cornerRadius="32dp"
+            app:strokeColor="#D63384"
+            app:strokeWidth="2dp"
+            app:icon="@android:drawable/ic_menu_myplaces"
+            app:iconTint="#D63384"
+            app:iconSize="22dp"
+            app:iconPadding="12dp"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeChatButton"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_marginBottom="10dp"
+            android:text="Chat"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FFF9FC"
+            app:cornerRadius="32dp"
+            app:strokeColor="#D63384"
+            app:strokeWidth="2dp"
+            app:icon="@android:drawable/ic_dialog_email"
+            app:iconTint="#D63384"
+            app:iconSize="22dp"
+            app:iconPadding="12dp"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeLatestButton"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_marginBottom="10dp"
+            android:text="Latest Posts"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FFF9FC"
+            app:cornerRadius="32dp"
+            app:strokeColor="#D63384"
+            app:strokeWidth="2dp"
+            app:icon="@android:drawable/ic_menu_recent_history"
+            app:iconTint="#D63384"
+            app:iconSize="22dp"
+            app:iconPadding="12dp"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeSuccessButton"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="Success Stories"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#D63384"
+            app:cornerRadius="32dp"
+            app:strokeColor="#D63384"
+            app:strokeWidth="2dp"
+            app:icon="@android:drawable/btn_star_big_on"
+            app:iconTint="#FFFFFF"
+            app:iconSize="22dp"
+            app:iconPadding="12dp"
+            app:iconGravity="textStart" />
+
+        <LinearLayout
+            android:id="@+id/latestSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Latest Posts"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:textColor="#D63384" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="15dp"
+                android:text="Items reported in the last 24 hours."
+                android:textSize="16sp"
+                android:fontFamily="serif"
+                android:textColor="#94536F" />
+
+            <TextView
+                android:id="@+id/noLatestItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="15dp"
+                android:text="No new items in the last 24 hours."
+                android:textSize="16sp"
+                android:fontFamily="serif"
+                android:textColor="#94536F"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerLatestItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:clipToPadding="false" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/successSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Success Stories"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:textColor="#D63384" />
+
+                <TextView
+                    android:id="@+id/totalReturnedCount"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:gravity="end"
+                    android:text="0 successfully returned items"
+                    android:textSize="12sp"
+                    android:fontFamily="serif"
+                    android:textColor="#398357" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/returnedItemsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

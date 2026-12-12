@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/menu_filter" android:title="Search &amp; Filter" android:icon="@android:drawable/ic_menu_search" app:showAsAction="always" />
+    <item android:id="@+id/menu_home" android:title="Home" app:showAsAction="never" />
+    <item android:id="@+id/menu_profile" android:title="My Profile" app:showAsAction="never" />
+    <item android:id="@+id/menu_chat" android:title="Chat" app:showAsAction="never" />
+    <item android:id="@+id/menu_lost" android:title="Lost Items" app:showAsAction="never" />
+    <item android:id="@+id/menu_found" android:title="Found Items" app:showAsAction="never" />
+    <item android:id="@+id/menu_map" android:title="Map" app:showAsAction="never" />
+    <item android:id="@+id/menu_logout" android:title="Logout" app:showAsAction="never" />
+</menu>

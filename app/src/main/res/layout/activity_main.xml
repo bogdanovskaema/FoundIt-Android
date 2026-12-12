@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F8BBD0">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Found It"
+        android:textSize="40sp"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:textColor="#E91E63"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="We help finding what you lost!"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/welcomeLoginButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:backgroundTint="#E91E63"
+        android:layout_marginTop="32dp"/>
+
+    <Button
+        android:id="@+id/welcomeRegisterButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Register"
+        android:backgroundTint="#E91E63"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

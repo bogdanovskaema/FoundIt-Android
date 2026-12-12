@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/detailsRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/detailsBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            android:backgroundTint="#FCE4EC" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"
+            android:text="Item details"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#D63384" />
+
+        <ImageView
+            android:id="@+id/detailsImage"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:contentDescription="Item photo" />
+
+        <TextView
+            android:id="@+id/detailsName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#D63384" />
+
+        <TextView
+            android:id="@+id/detailsCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D63384" />
+
+        <TextView
+            android:id="@+id/detailsDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textSize="17sp"
+            android:fontFamily="serif"
+            android:textColor="#94536F" />
+
+        <TextView
+            android:id="@+id/detailsLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/item_input_background"
+            android:foreground="?attr/selectableItemBackground"
+            android:padding="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="5dp"
+            android:textColor="#D63384"
+            android:drawableStart="@android:drawable/ic_menu_mylocation"
+            android:drawableTint="#D63384"
+            android:drawablePadding="12dp" />
+
+        <TextView
+            android:id="@+id/detailsDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            android:textColor="#94536F" />
+
+        <TextView
+            android:id="@+id/detailsType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            android:textColor="#D63384" />
+
+        <TextView
+            android:id="@+id/detailsStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            android:textColor="#94536F" />
+
+        <TextView
+            android:id="@+id/detailsPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            android:textColor="#94536F" />
+
+        <TextView
+            android:id="@+id/detailsEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            android:textColor="#94536F"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/detailsCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Call"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D63384"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/detailsEmailButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Send email"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            android:backgroundTint="#FCE4EC"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/detailsShareButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share to Chat"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FCE4EC"
+            app:cornerRadius="24dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/detailsEditButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Edit item"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            android:visibility="gone"
+            app:backgroundTint="#FFF9FC"
+            app:strokeColor="#D63384"
+            app:strokeWidth="1dp"
+            app:cornerRadius="25dp" />
+
+        <Button
+            android:id="@+id/detailsReturnedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Mark as Returned"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D63384"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/detailsDeleteButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Delete item"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            android:backgroundTint="#FCE4EC"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

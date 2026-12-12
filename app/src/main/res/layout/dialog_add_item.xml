@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFF9FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/dialogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Item"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#D63384"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <ImageView
+            android:id="@+id/itemImagePreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:contentDescription="Item photo" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/selectImageButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Image"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FCE4EC"
+            app:cornerRadius="24dp" />
+
+        <EditText
+            android:id="@+id/itemNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:hint="Item name"
+            android:inputType="textCapSentences"
+            android:textColor="#94536F"
+            android:textColorHint="#A64B75"
+            android:backgroundTint="#D63384" />
+
+        <Spinner
+            android:id="@+id/itemCategorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#D63384" />
+
+        <EditText
+            android:id="@+id/itemDescriptionInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Description"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top"
+            android:textColor="#94536F"
+            android:textColorHint="#A64B75"
+            android:backgroundTint="#D63384" />
+
+        <TextView
+            android:id="@+id/itemDateLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Date"
+            android:textSize="16sp"
+            android:textColor="#94536F" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/selectDateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select date"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FCE4EC"
+            app:cornerRadius="24dp" />
+
+        <EditText
+            android:id="@+id/itemLocationInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Location"
+            android:inputType="textCapSentences"
+            android:textColor="#94536F"
+            android:textColorHint="#A64B75"
+            android:backgroundTint="#D63384" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/selectLocationButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Select location on map"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            app:backgroundTint="#FCE4EC"
+            app:cornerRadius="24dp" />
+
+        <EditText
+            android:id="@+id/itemPhoneInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:hint="Phone number (optional)"
+            android:inputType="phone"
+            android:textColor="#94536F"
+            android:textColorHint="#A64B75"
+            android:backgroundTint="#D63384" />
+
+        <CheckBox
+            android:id="@+id/itemShowEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:checked="false"
+            android:buttonTint="#D63384"
+            android:text="Use my account email as contact"
+            android:textSize="15sp"
+            android:textColor="#94536F" />
+
+        <TextView
+            android:id="@+id/itemEmailPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:textSize="14sp"
+            android:textColor="#D63384"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

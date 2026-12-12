@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFF9FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:text="Search &amp; Filter"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textColor="#D63384" />
+
+        <EditText
+            android:id="@+id/filterNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:background="@drawable/item_input_background"
+            android:hint="Search by name"
+            android:textSize="16sp"
+            android:textColor="#94536F"
+            android:textColorHint="#A64B75"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D63384" />
+
+        <Spinner
+            android:id="@+id/filterCategorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:background="@drawable/item_input_background"
+            android:spinnerMode="dropdown" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Date"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D63384" />
+
+        <Button
+            android:id="@+id/filterDateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Any date"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D63384" />
+
+        <Button
+            android:id="@+id/filterClearDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear date"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            android:backgroundTint="#FCE4EC" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Location"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D63384" />
+
+        <EditText
+            android:id="@+id/filterLocationInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:background="@drawable/item_input_background"
+            android:hint="Search by location (optional)"
+            android:textSize="16sp"
+            android:textColor="#94536F"
+            android:textColorHint="#A64B75"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/filterMapButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose location on map"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D63384" />
+
+        <Button
+            android:id="@+id/filterGpsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Use my current location"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D63384" />
+
+        <TextView
+            android:id="@+id/filterSelectedLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="No radius filter selected"
+            android:textColor="#94536F" />
+
+        <Button
+            android:id="@+id/filterClearLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear selected location"
+            android:textAllCaps="false"
+            android:textColor="#D63384"
+            android:backgroundTint="#FCE4EC" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Search radius"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D63384" />
+
+        <Spinner
+            android:id="@+id/filterRadiusSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:background="@drawable/item_input_background"
+            android:spinnerMode="dropdown" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Radius applies only when a map or GPS location is selected."
+            android:textColor="#94536F"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+</ScrollView>
